@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/ProductMicroService/files/products.1pcw0y2o0s.xlsx">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\files\products.xlsx'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"1pcw0y2o0s"},{"Name":"integrity","Value":"sha256-uw\u002BrGGR5EhXhNYgT6HeJFLhFMA7WNRx\u002Bcuc3391RtBU="},{"Name":"label","Value":"_content/ProductMicroService/files/products.xlsx"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"7855"},{"Name":"Content-Type","Value":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"},{"Name":"ETag","Value":"\u0022uw\u002BrGGR5EhXhNYgT6HeJFLhFMA7WNRx\u002Bcuc3391RtBU=\u0022"},{"Name":"Last-Modified","Value":"Fri, 01 Aug 2025 12:07:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/ProductMicroService/files/products.xlsx">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\files\products.xlsx'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-uw\u002BrGGR5EhXhNYgT6HeJFLhFMA7WNRx\u002Bcuc3391RtBU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"7855"},{"Name":"Content-Type","Value":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"},{"Name":"ETag","Value":"\u0022uw\u002BrGGR5EhXhNYgT6HeJFLhFMA7WNRx\u002Bcuc3391RtBU=\u0022"},{"Name":"Last-Modified","Value":"Fri, 01 Aug 2025 12:07:12 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

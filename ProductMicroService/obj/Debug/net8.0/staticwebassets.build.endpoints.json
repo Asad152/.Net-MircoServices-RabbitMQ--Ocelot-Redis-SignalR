@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "files/products.1pcw0y2o0s.xlsx",
+      "AssetFile": "files/products.xlsx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7855"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 01 Aug 2025 12:07:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1pcw0y2o0s"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU="
+        },
+        {
+          "Name": "label",
+          "Value": "files/products.xlsx"
+        }
+      ]
+    },
+    {
+      "Route": "files/products.xlsx",
+      "AssetFile": "files/products.xlsx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7855"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 01 Aug 2025 12:07:12 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU="
+        }
+      ]
+    }
+  ]
+}

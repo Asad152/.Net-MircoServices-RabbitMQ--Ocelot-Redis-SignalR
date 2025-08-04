@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "AT8b+xrWFrK/JM/Yt6oQGCl1LVpDgttW8C8e9Tj3Xr4=",
+  "Source": "ProductMicroService",
+  "BasePath": "_content/ProductMicroService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ProductMicroService\\wwwroot",
+      "Source": "ProductMicroService",
+      "ContentRoot": "D:\\xampp\\htdocs\\Samanthic\\Shop\\ProductMicroService\\wwwroot\\",
+      "BasePath": "_content/ProductMicroService",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\xampp\\htdocs\\Samanthic\\Shop\\ProductMicroService\\wwwroot\\files\\products.xlsx",
+      "SourceId": "ProductMicroService",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\xampp\\htdocs\\Samanthic\\Shop\\ProductMicroService\\wwwroot\\",
+      "BasePath": "_content/ProductMicroService",
+      "RelativePath": "files/products#[.{fingerprint}]?.xlsx",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "1pcw0y2o0s",
+      "Integrity": "uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\products.xlsx"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "files/products.1pcw0y2o0s.xlsx",
+      "AssetFile": "D:\\xampp\\htdocs\\Samanthic\\Shop\\ProductMicroService\\wwwroot\\files\\products.xlsx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7855"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 01 Aug 2025 12:07:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1pcw0y2o0s"
+        },
+        {
+          "Name": "label",
+          "Value": "files/products.xlsx"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU="
+        }
+      ]
+    },
+    {
+      "Route": "files/products.xlsx",
+      "AssetFile": "D:\\xampp\\htdocs\\Samanthic\\Shop\\ProductMicroService\\wwwroot\\files\\products.xlsx",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7855"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 01 Aug 2025 12:07:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uw+rGGR5EhXhNYgT6HeJFLhFMA7WNRx+cuc3391RtBU="
+        }
+      ]
+    }
+  ]
+}
